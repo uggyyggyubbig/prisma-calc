@@ -131,6 +131,17 @@ python3 -m http.server 8000
 # acesse http://localhost:8000
 ```
 
+### Codespaces com desktop gráfico (VNC)
+
+O repositório inclui um [devcontainer](.devcontainer/devcontainer.json) que sobe um ambiente com **área de trabalho gráfica (Fluxbox)**, **Chromium**, **Node** e o site rodando na porta 8000.
+
+1. No GitHub, clique em **Code → Codespaces → Create codespace on main**.
+2. Aguarde a criação (a primeira vez demora alguns minutos).
+3. Abra a aba **Ports** e clique no ícone de globo da porta **6080** (Desktop noVNC). Senha: `vscode`.
+4. Dentro do desktop, abra o Chromium em `http://localhost:8000` para testar o site.
+
+Para usar um cliente VNC de verdade (TigerVNC, RealVNC etc.), encaminhe a porta 5901 com `gh codespace ports forward 5901:5901` e conecte em `localhost:5901`.
+
 ### Publicar no GitHub Pages
 
 Em **Settings → Pages**, escolha **Deploy from a branch**, selecione a branch `main` com a pasta `/ (root)` e salve. O site fica disponível em `https://<seu-usuario>.github.io/prisma-calc/`.
